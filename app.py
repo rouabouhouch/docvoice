@@ -10,6 +10,8 @@ from pypdf import PdfReader
 from docx import Document
 
 app = FastAPI()
+from fastapi.middleware.cors import CORSMiddleware
+app.add_middleware(CORSMiddleware, allow_origins=['https://rouabouhouch.github.io'], allow_methods=['GET','POST','DELETE'], allow_headers=['Content-Type'])
 root = Path(os.getenv("DATA_DIR", "data"))
 root.mkdir(parents=True, exist_ok=True)
 db = root / "index.sqlite"
