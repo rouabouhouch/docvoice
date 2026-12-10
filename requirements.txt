@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+httpx
+pypdf
+python-docx
+faster-whisper
+kokoro>=0.9.4
+soundfile
+numpy
